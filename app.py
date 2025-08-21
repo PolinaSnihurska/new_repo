@@ -8,5 +8,7 @@ elif sign == "-":
     print(f"Result: {num1 - num2}")
 elif sign == "*":
     print(f"Result: {num1 * num2}")
+elif sign == "/":
+    print(f"Result: {num1 / num2}")
 else:
-    print("Only '+', '-' and '*' are supported")
+    print("Only '+', '-', '*' and '/' are supported")
